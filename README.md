@@ -1,2 +1,3 @@
 # WGC-WHQZ-license
-An Strong License i MADED By just Text
+*Chapter 0.0.1 Economy License
+An
