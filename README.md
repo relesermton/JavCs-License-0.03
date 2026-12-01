@@ -14,5 +14,10 @@ What IS credits means An entity That Give a thanks to the real creator product |
 Dmca = Digital milenium Copyright Act is an Company or an Organzation Or a team taht Blocked AN SOFTWARE or REPO if an repo contained Uncredited Or stole an Big comany Redistribute that called Dmca We need an credits Sayed In Chapter 0.0.1 We need Credits To the first Maked the software If We get it It have an timestampe inhttps://Github.com/github/dmca All timestamp all
 # CHAPTER 0.05 License Information From this license
 Version : 0.03 Realsese 0.03 Suported Duo license at ones This License Are not vervied from the license tester This is still in experimental if this license Can handle to 3 licenses For repo
+#  Chapter 0.06 Software
+Software is an Application That IS Cannot be touched by Human hands
+#  Chapter 0.07 Hardware
+Hardware is An A product that can be touched
+
  
  
